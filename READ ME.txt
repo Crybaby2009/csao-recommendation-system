@@ -1,0 +1,24 @@
+# Cart Super Add-On (CSAO) Recommendation System
+
+## Project Structure
+
+data_generation.py        → Synthetic dataset simulation  
+feature_engineering.py    → Feature creation pipeline  
+train_model.py            → LightGBM training  
+evaluate.py               → Offline metrics  
+app.py                    → Inference API  
+architecture.html         → System architecture diagram  
+
+## How to Run
+
+1. Generate data:
+   python data_generation.py
+
+2. Train model:
+   python train_model.py
+
+3. Evaluate:
+   python evaluate.py
+
+4. Run API:
+   python app.py
